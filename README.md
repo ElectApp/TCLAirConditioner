@@ -147,7 +147,6 @@ These functions send commands to display symbols on the AC panel via the `RQ_SET
 | `showSA()` | `SA` | Single-shot display* |
 | `showPP()` | `PP` | Single-shot display* |
 | `showCF()` | `CF` | **Repeatable** — displays every time it is called |
-| `clearDisplay()` | *(off)* | Turns off the symbol display |
 | `setDisplay(TCLDisplay)` | custom | Send a `TCLDisplay` enum value directly |
 
 > **\*Important limitation:** `showAP()`, `showSA()`, and `showPP()` will only take effect on the **first call**. To show one of them again, a different symbol must be displayed in between. Use `showCF()` as the separator since it is the only repeatable one.
