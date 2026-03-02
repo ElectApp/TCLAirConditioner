@@ -1,0 +1,25 @@
+{
+  "name": "TCLAirConditioner",
+  "version": "1.1.0",
+  "description": "A library for controlling TCL air conditioner using the UART protocol. It is modified from https://github.com/thedesp/tclac",
+  "keywords": "tcl, iot, air-conditioner, uart",
+  "comment": "Implement a Wi-Fi reset feature",
+  "repository":
+  {
+    "type": "git",
+    "url": "https://github.com/ElectApp/TCLAirConditioner"
+  },
+  "authors":
+  [
+    {
+      "name": "Somsak Elect",
+      "email": "somsak.elect.new@gmail.com",
+      "url": "https://fb.com/somsakelect"
+    }
+  ],
+  "license": "MIT",
+  "dependencies": {
+  },
+  "frameworks": "arduino",
+  "platforms": ["espressif8266", "espressif32"]
+}
