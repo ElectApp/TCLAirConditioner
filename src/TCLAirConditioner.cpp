@@ -240,11 +240,18 @@ uint8_t TCLAirConditioner::frameReceiving()
     // Clear
     this->tx_lastTime = 0;
     // Callback
-    if (this->lastReqestCode == dataRX[TCL_OFFSET_CMD] && this->_onDataReceived)
+    if (this->_onDataReceived)
     {
-      this->_onDataReceived(this->lastReqestCode, state-1);
+      // timeout: dataRX อาจเป็นศูนย์ ให้ใช้ lastReqestCode แทน
+      if (state == 2) // Timeout
+      {
+        this->_onDataReceived(this->lastReqestCode, 1); // result=1: Timeout
+      }
+      else if (this->lastReqestCode == dataRX[TCL_OFFSET_CMD])
+      {
+        this->_onDataReceived(this->lastReqestCode, state - 1);
+      }
     }
-
   }
 
   return state;

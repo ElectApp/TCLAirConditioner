@@ -14,6 +14,8 @@
  * 2. กดปุ่ม Display ค้างไว้จนหน้าจอดับ
  * 3. กดปุ่ม Display ค้างไว้จนหน้าจอติด
  * 4. จอจะแสดง CF และ AP ตามลำดับ
+ * 
+ * V1.1.1 - แก้บัก Timeout ไม่คืนค่าใน Callback
  *
  * Original authors: Miguel Ãngel LÃ³pez, xaxexa
  * Arduino conversion: Claude AI Assistant
